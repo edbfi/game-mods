@@ -34,8 +34,8 @@ above and in its run's summary. A memory-patching trainer can still trip heurist
 
 <!-- The nightly workflow rewrites the links between these markers after each scan. -->
 <!-- nightly-virustotal:start -->
-[vt-dawn-of-war-de-munitorum-logistics]: https://www.virustotal.com/gui/file/f2cf3b408bf777e8b933148254d70438f87b3914d6f09a1494a3d40b017c7b67/detection
-[vt-metro-2033-redux-trainer]: https://www.virustotal.com/gui/file/ad48b23b9e99160b686423ab33711380368a1fdf814dfcb4696ad34a7e8384e8/detection
+[vt-dawn-of-war-de-munitorum-logistics]: https://www.virustotal.com/gui/file/dda73b28ee77902812c9da3ed1cdde8e91483368aa50c47dfb3848189180fd91/detection
+[vt-metro-2033-redux-trainer]: https://www.virustotal.com/gui/file/8cbcfbb1c9afd937b00ce9835468e55cac7438e45906d6f32802bbe6d75f6cce/detection
 <!-- nightly-virustotal:end -->
 
 ## Develop
