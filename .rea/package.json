@@ -1,6 +1,6 @@
 {
   "dependencies": {
     "node": "24.22.2",
-    "rea-agents": "6.10.1"
+    "rea-agents": "7.0.0"
   }
 }
