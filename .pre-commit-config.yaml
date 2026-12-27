@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# From edbfi-ci templates/pre-commit/shell and rust. Keep this filename: Dependabot's pre-commit updater
-# can't read prek.toml. CI runs prek run --all-files --hook-stage manual.
+# From edbfi-ci shared_ci/templates/pre-commit/{shell,rust}. Keep this filename: Dependabot's
+# pre-commit updater can't read prek.toml. CI runs prek run --all-files --hook-stage manual.
 default_install_hook_types: [pre-commit, commit-msg]
 default_stages: [pre-commit, manual]
 repos:
@@ -46,7 +46,7 @@ repos:
       - id: zizmor
 
   - repo: https://github.com/edbfi/edbfi-ci
-    rev: d07ccc13141d4aee4fa28546f4328f4e48d5363b  # frozen: v0.1.0
+    rev: 92cafe1bbed1ae6dccb70188c33a0dfa5d776b1c  # frozen: v0.2.0
     hooks:
       - id: privileged-jobs
 

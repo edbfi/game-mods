@@ -41,7 +41,8 @@ above and in its run's summary. A memory-patching trainer can still trip heurist
 ## Develop
 
 Each mod has a `justfile` with `test`, `build` and `package <version>`. From the repo root, `just test` and
-`just build` run them for every mod. Install [uv](https://docs.astral.sh/uv/) for `just ci` and packaging.
+`just build` run them for every mod. Put [uv](https://docs.astral.sh/uv/) on `PATH` for packaging and the
+workflow hook. The hooks and `just ci` require prek 0.5.0 or newer.
 
 ## License
 
