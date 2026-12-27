@@ -32,7 +32,7 @@ package version: build
     mkdir -p dist/stage
     cp -R build/. dist/stage/
     cp README.md ../../LICENSE dist/stage/
-    (cd dist/stage && python3 -m zipfile -c "$zip" {{modules}} README.md LICENSE)
+    (cd dist/stage && uv run --no-project --python 3.15 python -m zipfile -c "$zip" {{modules}} README.md LICENSE)
     rm -rf dist/stage
     echo "Created $zip"
 

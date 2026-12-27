@@ -34,7 +34,7 @@ if [[ "$mod" != trainer ]]; then
 fi
 
 manifest="$(dirname "$0")/../$dir/Cargo.toml"
-program="$(python3 -c '
+program="$(uv run --no-project --python 3.15 python -c '
 import sys, tomllib
 bins = tomllib.load(open(sys.argv[1], "rb")).get("bin", [])
 if len(bins) != 1:
@@ -45,7 +45,7 @@ exe="$files/$program/$program.exe"
 [[ ${#exes[@]} -eq 1 && -f "$exe" ]] || die "$dir must ship exactly one .exe, $program/$program.exe; found ${exes[*]:-none}"
 
 # The PE must carry a VERSIONINFO (type 16) whose FileVersion is the version, and an application manifest (type 24).
-python3 - "$exe" "$version" <<'PY'
+uv run --no-project --python 3.15 python - "$exe" "$version" <<'PY'
 import re, struct, sys
 path, version = sys.argv[1], sys.argv[2]
 data = open(path, "rb").read()
