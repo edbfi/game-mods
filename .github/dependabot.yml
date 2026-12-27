@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# From edbfi-ci templates/dependabot.shell.yml, plus the root Cargo workspace and its pinned toolchain.
+# From edbfi-ci shared_ci/templates/dependabot/dependabot.shell.yml, plus the root Cargo workspace and its pinned toolchain.
 version: 2
 updates:
   - package-ecosystem: github-actions
