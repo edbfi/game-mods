@@ -29,7 +29,7 @@ just --justfile "$dir/justfile" --working-directory "$dir" package "$version"
 
 zip="$dir/dist/$game-$mod-$version.zip"
 [[ -f "$zip" && ! -L "$zip" ]] || die "$zip was not built"
-python3 - "$zip" <<'PY'
+uv run --no-project --python 3.15 python - "$zip" <<'PY'
 import stat, sys, zipfile
 infos = zipfile.ZipFile(sys.argv[1]).infolist()
 if not any(not info.is_dir() for info in infos):
@@ -60,11 +60,11 @@ echo "$zip: $(stat -c %s "$zip") bytes, sha256 $sha"
 if [[ -n "$extract" ]]; then
   [[ ! -e "$extract" ]] || die "$extract already exists"
   mkdir -p "$extract"
-  python3 -m zipfile -e "$zip" "$extract"
+  uv run --no-project --python 3.15 python -m zipfile -e "$zip" "$extract"
   # The artifact must hold exactly the zip's files: no links, nothing lost.
   [[ -z "$(find "$extract" ! -type f ! -type d -print -quit)" ]] || die "$extract holds something other than files"
   files="$(find "$extract" -type f | wc -l)"
-  entries="$(python3 -c 'import sys, zipfile; print(sum(not i.is_dir() for i in zipfile.ZipFile(sys.argv[1]).infolist()))' "$zip")"
+  entries="$(uv run --no-project --python 3.15 python -c 'import sys, zipfile; print(sum(not i.is_dir() for i in zipfile.ZipFile(sys.argv[1]).infolist()))' "$zip")"
   [[ "$files" -eq "$entries" ]] || die "$extract holds $files files; the zip has $entries"
   echo "Extracted $files files to $extract"
 fi

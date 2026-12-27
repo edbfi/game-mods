@@ -14,6 +14,7 @@ build: (each "build")
 
 # Run what CI runs: prek, then every mod's tests and build.
 ci:
+    uv python install 3.15
     prek run --all-files --hook-stage manual
     just test
     just build

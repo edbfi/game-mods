@@ -41,7 +41,7 @@ above and in its run's summary. A memory-patching trainer can still trip heurist
 ## Develop
 
 Each mod has a `justfile` with `test`, `build` and `package <version>`. From the repo root, `just test` and
-`just build` run them for every mod.
+`just build` run them for every mod. Install [uv](https://docs.astral.sh/uv/) for `just ci` and packaging.
 
 ## License
 
