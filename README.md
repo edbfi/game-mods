@@ -32,6 +32,14 @@ and download the mod under **Artifacts** (this needs a GitHub sign-in).
 Every download is submitted to VirusTotal: a release's report links are in its notes, a nightly's in the table
 above and in its run's summary. A memory-patching trainer can still trip heuristic detections.
 
+Releases from December 28, 2026 are also signed. To check one, get the `.mldsa87.sig` file next to the zip and the
+[release public key](keys/release-mldsa87.pub.pem). With OpenSSL 3.5 or newer, use the release's tag and file name,
+for example for the Metro 2033 Redux trainer:
+
+```sh
+openssl pkeyutl -verify -rawin -pubin -inkey release-mldsa87.pub.pem -pkeyopt context-string:edbfi/game-mods/metro-2033-redux/trainer/vX.Y.Z/metro-2033-redux-trainer-X.Y.Z.zip -in metro-2033-redux-trainer-X.Y.Z.zip -sigfile metro-2033-redux-trainer-X.Y.Z.zip.mldsa87.sig
+```
+
 <!-- The nightly workflow rewrites the links between these markers after each scan. -->
 <!-- nightly-virustotal:start -->
 [vt-dawn-of-war-de-munitorum-logistics]: https://www.virustotal.com/gui/file/e85c94db78bf2b8030f81eaac380653d08ecca157a1a809f593df56a02773d2e/detection
