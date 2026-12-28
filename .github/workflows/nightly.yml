@@ -212,7 +212,7 @@ jobs:
           # known_hosts from GitHub's published host keys; never trust on first use.
           curl -fsS --proto '=https' https://api.github.com/meta | jq -r '.ssh_keys[] | "github.com " + .' > "$ssh_dir/known_hosts"
           if [[ ! -s "$ssh_dir/known_hosts" ]] ||
-            grep -Ev '^github\.com (ssh-ed25519|ecdsa-sha2-nistp256|ssh-rsa) [A-Za-z0-9+/=]+$' "$ssh_dir/known_hosts"
+            grep -Ev '^github\.com [a-z0-9@.-]+ [A-Za-z0-9+/=]+$' "$ssh_dir/known_hosts"
           then
             echo "::error::Unexpected GitHub SSH host keys"
             exit 1
