@@ -42,8 +42,8 @@ openssl pkeyutl -verify -rawin -pubin -inkey release-mldsa87.pub.pem -pkeyopt co
 
 <!-- The nightly workflow rewrites the links between these markers after each scan. -->
 <!-- nightly-virustotal:start -->
-[vt-dawn-of-war-de-munitorum-logistics]: https://www.virustotal.com/gui/file/1bc7873fb29eb0a7bee5d5ff5f98e5aaf37f44c0bdcb2def44c36d1707217bac/detection
-[vt-metro-2033-redux-trainer]: https://www.virustotal.com/gui/file/df34c2e1e14ca44840c0028b22d351adcf4981cdf22633bfd8762e520f04ae7f/detection
+[vt-dawn-of-war-de-munitorum-logistics]: https://www.virustotal.com/gui/file/73c4302bbe9ce0c8052f94965cfa3bac6ac15a43176febaa5efaacd1fe06f711/detection
+[vt-metro-2033-redux-trainer]: https://www.virustotal.com/gui/file/88aff52d3eb0f45801637c88e14caddc62a8da081e50dbf5885b82c708800478/detection
 <!-- nightly-virustotal:end -->
 
 ## Develop
